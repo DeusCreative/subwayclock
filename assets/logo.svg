@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 250 250">
+  <defs>
+    <style>
+      .cls-1{fill:#e9e9ea}
+    </style>
+  </defs>
+  <title>Logo.ai</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M131.406 216.852 L37.967 216.852 L37.967 179.061 L131.406 179.061 Z" class="cls-1"/>
+      <path d="M212.033 70.939 L56.862 70.939 L56.862 33.148 L212.033 33.148 Z" class="cls-1"/>
+      <path d="M174.165 137.234 L174.242 52.044 L212.033 52.044 L211.955 137.234 Z" class="cls-1"/>
+      <path d="M133.977 176.908 L134.054 139.103 L171.845 139.103 L171.767 176.908 Z" class="cls-1"/>
+      <path d="M37.967 216.852 L37.967 52.044 L75.757 52.044 L75.757 216.852 Z" class="cls-1"/>
+    </g>
+  </g>
+</svg>

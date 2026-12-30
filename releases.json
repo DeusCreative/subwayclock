@@ -1,0 +1,5 @@
+[
+ {"version": 16, "date": "2026-12-30", "notes": {
+  "en": ["New layout: time on the left, date on the right, and the countdown stays put when a note comes in.", "Notes play once, and the countdown comes back much faster afterwards.", "The app tells you when an update is ready and installs it with one tap.", "Swipe a train or note left to edit or delete it.", "Clearer sound at high volume.", "Easier Wi-Fi setup."],
+  "ko": ["새 화면: 시간은 왼쪽, 날짜는 오른쪽에 나오고, 메모가 나와도 남은 시간이 움직이지 않아요.", "메모는 한 번만 나오고, 끝나면 남은 시간이 훨씬 빨리 돌아와요.", "새 업데이트가 나오면 앱이 알려 주고, 한 번만 누르면 설치돼요.", "열차나 메모를 왼쪽으로 밀어 편집하거나 삭제할 수 있어요.", "큰 음량에서도 소리가 더 깨끗해요.", "Wi-Fi 설정이 더 쉬워졌어요."]}}
+]
