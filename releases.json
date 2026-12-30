@@ -1,5 +1,27 @@
 [
  {
+  "version": 19,
+  "date": "2026-12-30",
+  "notes": {
+   "en": [
+    "Easy to come back to: open subwayclock.local on your Wi-Fi, or add the clock to your home screen. The app shows you how.",
+    "Six new station sounds made for the clock: Inbound train, Outbound train, Transfer melody, Platform bell, Soft two-tone and Last train.",
+    "Your own sounds can be 20 seconds long, up from 10, and they sound clearer.",
+    "Uploads get ready by themselves: silence at the start is cut and the volume is evened out.",
+    "Fixes: upload windows open at the top on small phones, and the train preview shows today's date.",
+    "Smoother app: screens, windows, lists and switches now move gently. It follows your phone's Reduce Motion setting."
+   ],
+   "ko": [
+    "다시 열기 쉬워졌어요. 같은 Wi-Fi에서 subwayclock.local을 열거나 홈 화면에 추가하세요. 앱에서 방법을 알려 줘요.",
+    "시계를 위해 만든 새로운 역 소리 6가지: 상행 열차, 하행 열차, 환승 가락, 승강장 벨, 부드러운 두 음, 막차.",
+    "내 소리를 10초에서 20초로 늘렸고, 더 또렷하게 들려요.",
+    "올린 소리는 앞부분의 빈 소리를 자르고 크기를 알아서 맞춰요.",
+    "작은 휴대폰에서 올리기 창이 맨 위부터 열리고, 열차 미리보기에 오늘 날짜가 나와요.",
+    "앱이 더 부드러워졌어요. 화면, 창, 목록, 스위치가 자연스럽게 움직이고, 휴대폰의 동작 줄이기 설정을 따라요."
+   ]
+  }
+ },
+ {
   "version": 18,
   "date": "2026-12-30",
   "notes": {
