@@ -1,25 +1,17 @@
 {
- "version": 16,
+ "version": 17,
  "date": "2026-12-30",
- "file": "subwayclock-16.bin",
- "size": 1648400,
- "sha256": "6101f098b7e6461deaa60a0f6f41b7a092db8535d72e9361ed9b668c9a47503e",
+ "file": "subwayclock-17.bin",
+ "size": 1648880,
+ "sha256": "aa2f1c4faeef2ccc8417dc7f4fc383bba21a1aadd127b11ce604cfc63a3c40b1",
  "notes": {
   "en": [
-   "New layout: time on the left, date on the right, and the countdown stays put when a note comes in.",
-   "Notes play once, and the countdown comes back much faster afterwards.",
-   "The app tells you when an update is ready and installs it with one tap.",
-   "Swipe a train or note left to edit or delete it.",
-   "Clearer sound at high volume.",
-   "Easier Wi-Fi setup."
+   "The time and date stay perfectly still when a note comes in or a train leaves.",
+   "A little more space around the top line."
   ],
   "ko": [
-   "새 화면: 시간은 왼쪽, 날짜는 오른쪽에 나오고, 메모가 나와도 남은 시간이 움직이지 않아요.",
-   "메모는 한 번만 나오고, 끝나면 남은 시간이 훨씬 빨리 돌아와요.",
-   "새 업데이트가 나오면 앱이 알려 주고, 한 번만 누르면 설치돼요.",
-   "열차나 메모를 왼쪽으로 밀어 편집하거나 삭제할 수 있어요.",
-   "큰 음량에서도 소리가 더 깨끗해요.",
-   "Wi-Fi 설정이 더 쉬워졌어요."
+   "메모가 나오거나 열차가 떠나도 시간과 날짜가 움직이지 않아요.",
+   "맨 윗줄 위에 여백이 조금 더 생겼어요."
   ]
  }
 }
