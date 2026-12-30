@@ -1,5 +1,21 @@
 [
  {
+  "version": 18,
+  "date": "2026-12-30",
+  "notes": {
+   "en": [
+    "Notes and the countdown move together, like one long ticker, at one steady speed.",
+    "Notes: a bigger message box, and 28 new pictures to add, from cars to cats.",
+    "Pick how often a note shows with a scroll wheel: always, randomly, every 1 min to every 4 hours, or your own number."
+   ],
+   "ko": [
+    "메모와 남은 시간이 하나의 긴 글처럼 함께, 일정한 속도로 움직여요.",
+    "메모 입력 칸이 더 커지고, 새 그림 28개를 넣을 수 있어요.",
+    "메모가 나오는 간격을 휠로 골라요. 항상, 무작위로, 1분에서 4시간마다, 또는 직접 입력할 수 있어요."
+   ]
+  }
+ },
+ {
   "version": 17,
   "date": "2026-12-30",
   "notes": {

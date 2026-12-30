@@ -1,17 +1,19 @@
 {
- "version": 17,
+ "version": 18,
  "date": "2026-12-30",
- "file": "subwayclock-17.bin",
- "size": 1648880,
- "sha256": "aa2f1c4faeef2ccc8417dc7f4fc383bba21a1aadd127b11ce604cfc63a3c40b1",
+ "file": "subwayclock-18.bin",
+ "size": 1654144,
+ "sha256": "58c2e70260b7f4d249284dab101bd37996b847e93f69c1c2da361ee56dbaf9f4",
  "notes": {
   "en": [
-   "The time and date stay perfectly still when a note comes in or a train leaves.",
-   "A little more space around the top line."
+   "Notes and the countdown move together, like one long ticker, at one steady speed.",
+   "Notes: a bigger message box, and 28 new pictures to add, from cars to cats.",
+   "Pick how often a note shows with a scroll wheel: always, randomly, every 1 min to every 4 hours, or your own number."
   ],
   "ko": [
-   "메모가 나오거나 열차가 떠나도 시간과 날짜가 움직이지 않아요.",
-   "맨 윗줄 위에 여백이 조금 더 생겼어요."
+   "메모와 남은 시간이 하나의 긴 글처럼 함께, 일정한 속도로 움직여요.",
+   "메모 입력 칸이 더 커지고, 새 그림 28개를 넣을 수 있어요.",
+   "메모가 나오는 간격을 휠로 골라요. 항상, 무작위로, 1분에서 4시간마다, 또는 직접 입력할 수 있어요."
   ]
  }
 }
