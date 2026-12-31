@@ -1,27 +1,25 @@
 {
- "version": 21,
- "date": "2026-12-30",
- "file": "subwayclock-21.bin",
- "size": 2426848,
- "sha256": "2546deb6799e49f712804f8392c51d861b825e5ee1e35a199aa4fc4222476ccd",
+ "version": 22,
+ "date": "2026-12-31",
+ "file": "subwayclock-22.bin",
+ "size": 2429936,
+ "sha256": "24d35a249d702d33ef8c1750603b0deba794853736d22598ce17423185299351",
  "notes": {
   "en": [
-   "Give each train its own volume. Leave it alone and it follows Settings.",
-   "Hear any sound on your phone or on the clock itself, with a button for each.",
-   "Factory reset, in the details behind the version.",
-   "Your sounds have their own page, so Settings is much shorter.",
-   "Settings starts with language and clock, then the train.",
-   "The line with the next train under the board is gone, since the board already shows it.",
-   "The Add to Home Screen button goes away once you've opened the app from its icon."
+   "The next train is always on the board. It waits 2 stations away and starts moving at 30 minutes.",
+   "New buttons under the board: Quick train (5 to 45 minutes from now) and Mute.",
+   "Dim at night: pick the hours and how dark. The lowest brightness is now much darker.",
+   "“is now approaching” starts at 15 seconds and plays once.",
+   "Two trains close together and your notes take turns on the middle line.",
+   "Bigger, darker text in the app, and fixes for long train names and small phones."
   ],
   "ko": [
-   "열차마다 음량을 따로 정할 수 있어요. 그대로 두면 설정을 따라요.",
-   "소리마다 버튼이 두 개예요. 휴대폰에서도, 시계에서도 들어 볼 수 있어요.",
-   "버전을 누르면 나오는 화면에 공장 초기화가 생겼어요.",
-   "내 소리가 따로 한 페이지로 옮겨져 설정이 훨씬 짧아졌어요.",
-   "설정이 언어와 시계부터 시작하고, 그다음이 열차예요.",
-   "전광판에 이미 나오는 다음 열차 안내 줄을 없앴어요.",
-   "아이콘으로 앱을 연 적이 있으면 홈 화면에 추가 버튼이 사라져요."
+   "다음 열차가 항상 전광판에 보여요. 전전역에서 기다리다가 30분 전부터 움직여요.",
+   "전광판 아래에 새 버튼이 생겼어요: 빠른 열차(5분~45분 뒤)와 음소거.",
+   "밤에는 어둡게: 시간과 밝기를 고를 수 있어요. 가장 낮은 밝기도 훨씬 어두워졌어요.",
+   "“들어오고 있습니다” 안내는 15초 전에 시작해서 한 번만 나와요.",
+   "가까운 두 열차와 메모가 가운데 줄에 번갈아 나와요.",
+   "앱 글자가 더 크고 진해졌고, 긴 열차 이름과 작은 휴대폰 문제를 고쳤어요."
   ]
  }
 }
