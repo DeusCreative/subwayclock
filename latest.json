@@ -1,23 +1,27 @@
 {
- "version": 20,
+ "version": 21,
  "date": "2026-12-30",
- "file": "subwayclock-20.bin",
- "size": 2421760,
- "sha256": "020bbea42522a6983ad5f9dc55a43366c7feb6c1457af37ef27cab59505bd3fa",
+ "file": "subwayclock-21.bin",
+ "size": 2426848,
+ "sha256": "2546deb6799e49f712804f8392c51d861b825e5ee1e35a199aa4fc4222476ccd",
  "notes": {
   "en": [
-   "Opens faster: the app shows up right away from the second visit on, and the clock no longer makes phones wait in line.",
-   "Clock and Settings sit at the bottom now, where your thumb is.",
-   "Windows close with a quick motion.",
-   "Tap the version at the bottom of Settings for details and tools: updates, activity log, change Wi-Fi and restart.",
-   "Cleaner alignment everywhere, and the arrival time stays inside its box."
+   "Give each train its own volume. Leave it alone and it follows Settings.",
+   "Hear any sound on your phone or on the clock itself, with a button for each.",
+   "Factory reset, in the details behind the version.",
+   "Your sounds have their own page, so Settings is much shorter.",
+   "Settings starts with language and clock, then the train.",
+   "The line with the next train under the board is gone, since the board already shows it.",
+   "The Add to Home Screen button goes away once you've opened the app from its icon."
   ],
   "ko": [
-   "더 빨리 열려요. 두 번째부터는 앱이 바로 나오고, 휴대폰이 차례를 기다리지 않아요.",
-   "시계와 설정 메뉴가 엄지손가락이 닿는 아래쪽으로 내려왔어요.",
-   "창이 빠르고 부드럽게 닫혀요.",
-   "설정 맨 아래의 버전을 누르면 업데이트, 활동 기록, Wi-Fi 바꾸기, 다시 시작이 나와요.",
-   "전체 정렬을 다듬었고, 도착 시각이 칸 밖으로 나가지 않아요."
+   "열차마다 음량을 따로 정할 수 있어요. 그대로 두면 설정을 따라요.",
+   "소리마다 버튼이 두 개예요. 휴대폰에서도, 시계에서도 들어 볼 수 있어요.",
+   "버전을 누르면 나오는 화면에 공장 초기화가 생겼어요.",
+   "내 소리가 따로 한 페이지로 옮겨져 설정이 훨씬 짧아졌어요.",
+   "설정이 언어와 시계부터 시작하고, 그다음이 열차예요.",
+   "전광판에 이미 나오는 다음 열차 안내 줄을 없앴어요.",
+   "아이콘으로 앱을 연 적이 있으면 홈 화면에 추가 버튼이 사라져요."
   ]
  }
 }

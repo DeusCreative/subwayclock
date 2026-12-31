@@ -1,5 +1,29 @@
 [
  {
+  "version": 21,
+  "date": "2026-12-30",
+  "notes": {
+   "en": [
+    "Give each train its own volume. Leave it alone and it follows Settings.",
+    "Hear any sound on your phone or on the clock itself, with a button for each.",
+    "Factory reset, in the details behind the version.",
+    "Your sounds have their own page, so Settings is much shorter.",
+    "Settings starts with language and clock, then the train.",
+    "The line with the next train under the board is gone, since the board already shows it.",
+    "The Add to Home Screen button goes away once you've opened the app from its icon."
+   ],
+   "ko": [
+    "열차마다 음량을 따로 정할 수 있어요. 그대로 두면 설정을 따라요.",
+    "소리마다 버튼이 두 개예요. 휴대폰에서도, 시계에서도 들어 볼 수 있어요.",
+    "버전을 누르면 나오는 화면에 공장 초기화가 생겼어요.",
+    "내 소리가 따로 한 페이지로 옮겨져 설정이 훨씬 짧아졌어요.",
+    "설정이 언어와 시계부터 시작하고, 그다음이 열차예요.",
+    "전광판에 이미 나오는 다음 열차 안내 줄을 없앴어요.",
+    "아이콘으로 앱을 연 적이 있으면 홈 화면에 추가 버튼이 사라져요."
+   ]
+  }
+ },
+ {
   "version": 20,
   "date": "2026-12-30",
   "notes": {
