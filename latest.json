@@ -1,25 +1,23 @@
 {
- "version": 19,
+ "version": 20,
  "date": "2026-12-30",
- "file": "subwayclock-19.bin",
- "size": 2416496,
- "sha256": "4145cf4556e56b926564cb7f70333f1795a43fce19d368cd49d9fdf7adb7422f",
+ "file": "subwayclock-20.bin",
+ "size": 2421760,
+ "sha256": "020bbea42522a6983ad5f9dc55a43366c7feb6c1457af37ef27cab59505bd3fa",
  "notes": {
   "en": [
-   "Easy to come back to: open subwayclock.local on your Wi-Fi, or add the clock to your home screen. The app shows you how.",
-   "Six new station sounds made for the clock: Inbound train, Outbound train, Transfer melody, Platform bell, Soft two-tone and Last train.",
-   "Your own sounds can be 20 seconds long, up from 10, and they sound clearer.",
-   "Uploads get ready by themselves: silence at the start is cut and the volume is evened out.",
-   "Fixes: upload windows open at the top on small phones, and the train preview shows today's date.",
-   "Smoother app: screens, windows, lists and switches now move gently. It follows your phone's Reduce Motion setting."
+   "Opens faster: the app shows up right away from the second visit on, and the clock no longer makes phones wait in line.",
+   "Clock and Settings sit at the bottom now, where your thumb is.",
+   "Windows close with a quick motion.",
+   "Tap the version at the bottom of Settings for details and tools: updates, activity log, change Wi-Fi and restart.",
+   "Cleaner alignment everywhere, and the arrival time stays inside its box."
   ],
   "ko": [
-   "다시 열기 쉬워졌어요. 같은 Wi-Fi에서 subwayclock.local을 열거나 홈 화면에 추가하세요. 앱에서 방법을 알려 줘요.",
-   "시계를 위해 만든 새로운 역 소리 6가지: 상행 열차, 하행 열차, 환승 가락, 승강장 벨, 부드러운 두 음, 막차.",
-   "내 소리를 10초에서 20초로 늘렸고, 더 또렷하게 들려요.",
-   "올린 소리는 앞부분의 빈 소리를 자르고 크기를 알아서 맞춰요.",
-   "작은 휴대폰에서 올리기 창이 맨 위부터 열리고, 열차 미리보기에 오늘 날짜가 나와요.",
-   "앱이 더 부드러워졌어요. 화면, 창, 목록, 스위치가 자연스럽게 움직이고, 휴대폰의 동작 줄이기 설정을 따라요."
+   "더 빨리 열려요. 두 번째부터는 앱이 바로 나오고, 휴대폰이 차례를 기다리지 않아요.",
+   "시계와 설정 메뉴가 엄지손가락이 닿는 아래쪽으로 내려왔어요.",
+   "창이 빠르고 부드럽게 닫혀요.",
+   "설정 맨 아래의 버전을 누르면 업데이트, 활동 기록, Wi-Fi 바꾸기, 다시 시작이 나와요.",
+   "전체 정렬을 다듬었고, 도착 시각이 칸 밖으로 나가지 않아요."
   ]
  }
 }

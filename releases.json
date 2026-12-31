@@ -1,5 +1,25 @@
 [
  {
+  "version": 20,
+  "date": "2026-12-30",
+  "notes": {
+   "en": [
+    "Opens faster: the app shows up right away from the second visit on, and the clock no longer makes phones wait in line.",
+    "Clock and Settings sit at the bottom now, where your thumb is.",
+    "Windows close with a quick motion.",
+    "Tap the version at the bottom of Settings for details and tools: updates, activity log, change Wi-Fi and restart.",
+    "Cleaner alignment everywhere, and the arrival time stays inside its box."
+   ],
+   "ko": [
+    "더 빨리 열려요. 두 번째부터는 앱이 바로 나오고, 휴대폰이 차례를 기다리지 않아요.",
+    "시계와 설정 메뉴가 엄지손가락이 닿는 아래쪽으로 내려왔어요.",
+    "창이 빠르고 부드럽게 닫혀요.",
+    "설정 맨 아래의 버전을 누르면 업데이트, 활동 기록, Wi-Fi 바꾸기, 다시 시작이 나와요.",
+    "전체 정렬을 다듬었고, 도착 시각이 칸 밖으로 나가지 않아요."
+   ]
+  }
+ },
+ {
   "version": 19,
   "date": "2026-12-30",
   "notes": {
