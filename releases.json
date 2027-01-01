@@ -1,5 +1,19 @@
 [
  {
+  "version": 23,
+  "date": "2027-01-01",
+  "notes": {
+   "en": [
+    "The board shows a short sign when you mute it or turn sound back on.",
+    "While it is muted, a small red speaker stays next to the time."
+   ],
+   "ko": [
+    "음소거하거나 소리를 켜면 전광판에 짧은 안내가 나와요.",
+    "음소거 중에는 시간 옆에 작은 빨간 스피커가 보여요."
+   ]
+  }
+ },
+ {
   "version": 22,
   "date": "2026-12-31",
   "notes": {
