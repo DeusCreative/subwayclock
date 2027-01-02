@@ -1,5 +1,21 @@
 [
  {
+  "version": 25,
+  "date": "2027-01-02",
+  "notes": {
+   "en": [
+    "More like a real station: the board lists your next 2 trains, and the train itself shows up 30 minutes before.",
+    "New setting: Always show a train, if you like one waiting all the time.",
+    "Easier to read: names on the left, times on the right. Long names scroll, and the time stays put."
+   ],
+   "ko": [
+    "진짜 역처럼 다음 두 열차를 글자로 보여 주고, 열차 그림은 도착 30분 전에 나타나요.",
+    "새 설정: 열차 항상 보기. 열차가 늘 보이는 게 좋으면 켜세요.",
+    "더 읽기 쉽게: 이름은 왼쪽, 시간은 오른쪽. 긴 이름은 흐르고 시간은 그대로 있어요."
+   ]
+  }
+ },
+ {
   "version": 24,
   "date": "2027-01-01",
   "notes": {
