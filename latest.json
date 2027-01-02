@@ -1,17 +1,19 @@
 {
- "version": 23,
+ "version": 24,
  "date": "2027-01-01",
- "file": "subwayclock-23.bin",
- "size": 2433056,
- "sha256": "975d24f91781b2c079f144a1e94b2d90c3c8e4b2362b005ffd690666f4c72e7f",
+ "file": "subwayclock-24.bin",
+ "size": 2430704,
+ "sha256": "2c49d70c33239179a65053aacfd3331e74161a54f1ac462e6ecf2e9a07ee0213",
  "notes": {
   "en": [
-   "The board shows a short sign when you mute it or turn sound back on.",
-   "While it is muted, a small red speaker stays next to the time."
+   "Cancel a quick train from the list, or with the button under the board.",
+   "Quick trains leave the list right after they arrive, and stuck ones are cleared.",
+   "Muting shows only the small red speaker by the time. The pop-up is gone."
   ],
   "ko": [
-   "음소거하거나 소리를 켜면 전광판에 짧은 안내가 나와요.",
-   "음소거 중에는 시간 옆에 작은 빨간 스피커가 보여요."
+   "빠른 열차를 목록이나 전광판 아래 버튼에서 취소할 수 있어요.",
+   "빠른 열차는 도착하면 바로 목록에서 사라지고, 남아 있던 것도 정리돼요.",
+   "음소거하면 시간 옆에 작은 빨간 스피커만 보여요. 팝업은 없앴어요."
   ]
  }
 }

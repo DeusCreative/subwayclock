@@ -1,5 +1,21 @@
 [
  {
+  "version": 24,
+  "date": "2027-01-01",
+  "notes": {
+   "en": [
+    "Cancel a quick train from the list, or with the button under the board.",
+    "Quick trains leave the list right after they arrive, and stuck ones are cleared.",
+    "Muting shows only the small red speaker by the time. The pop-up is gone."
+   ],
+   "ko": [
+    "빠른 열차를 목록이나 전광판 아래 버튼에서 취소할 수 있어요.",
+    "빠른 열차는 도착하면 바로 목록에서 사라지고, 남아 있던 것도 정리돼요.",
+    "음소거하면 시간 옆에 작은 빨간 스피커만 보여요. 팝업은 없앴어요."
+   ]
+  }
+ },
+ {
   "version": 23,
   "date": "2027-01-01",
   "notes": {
